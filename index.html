@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO: Título optimizado -->
+  <title>HEVEL Systems | Automatización con IA para Empresas</title>
+  
+  <!-- SEO: Descripción para motores de búsqueda -->
+  <meta name="description" content="En HEVEL Systems ofrecemos servicios de automatización con Inteligencia Artificial (IA) para empresas. Optimizamos procesos, desarrollamos soluciones a medida y potenciamos la transformación digital de tu negocio." />
+  
+  <!-- SEO: Palabras clave -->
+  <meta name="keywords" content="automatizaciones, ia, inteligencia artificial, servicios a empresas, servicios de ia, optimización de procesos, consultoría tecnológica, desarrollo web, hevel systems" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  
+  <!-- Se ha extraído el CSS a un archivo separado llamado "style.css" -->
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <header>
+    <!-- Se recomienda que el vídeo sea lo más ligero posible -->
+    <video class="bg-video" autoplay muted loop playsinline>
+      <source src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/video_preview.webm" type="video/webm">
+      Tu navegador no soporta vídeos WebM.
+    </video>
+    <div class="container animate-on-scroll">
+      <h1>HEVEL Systems</h1>
+      <p class="sub">De todos para todos</p>
+      <div class="cta">
+        <button onclick="document.getElementById('contacto').scrollIntoView()">Contáctanos</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="servicios">
+      <div class="section-content">
+        <h2 class="animate-on-scroll">Nuestros Servicios</h2>
+        <div class="services-grid">
+          <div class="service animate-on-scroll">
+            <h3>Automatización con IA</h3>
+            <p>Optimizamos tus procesos de negocio con soluciones de inteligencia artificial a medida.</p>
+          </div>
+          <div class="service animate-on-scroll">
+            <h3>Desarrollo Web Moderno</h3>
+            <p>Creamos sitios web modernos y responsivos que capturan la esencia de tu marca.</p>
+          </div>
+          <div class="service animate-on-scroll">
+            <h3>Consultoría Tecnológica</h3>
+            <p>Te guiamos en la transformación digital de tu empresa para que alcances nuevos horizontes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <div class="section-content">
+        <h2 class="animate-on-scroll">Proyectos Destacados</h2>
+        <div class="projects-gallery">
+          <a href="proyectos.html" class="project animate-on-scroll">Proyecto Alfa</a>
+          <a href="proyectos.html" class="project animate-on-scroll">Proyecto Beta</a>
+          <a href="proyectos.html" class="project animate-on-scroll">Proyecto Gamma</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="section-content">
+        <h2 class="animate-on-scroll">Hablemos</h2>
+        <form class="animate-on-scroll">
+          <input type="text" placeholder="Tu Nombre" required>
+          <input type="email" placeholder="Tu Correo Electrónico" required>
+          <textarea rows="5" placeholder="Tu Mensaje" required></textarea>
+          <button type="submit">Enviar Mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 HEVEL Systems. Todos los derechos reservados.</p>
+    <div class="socials">
+      <a href="https://www.instagram.com/hevel.systems/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.tiktok.com/@hevelsystems" target="_blank" rel="noopener noreferrer">TikTok</a>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+
+      const elementsToAnimate = document.querySelectorAll('.animate-on-scroll');
+      elementsToAnimate.forEach(el => {
+        observer.observe(el);
+      });
+    });
+  </script>
+
+</body>
+</html>
